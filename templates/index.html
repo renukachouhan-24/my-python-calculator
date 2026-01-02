@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Modern Python Calculator</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="calculator">
+        <form action="/calculate" method="post">
+            <input type="text" name="display" value="{{ result if result else '' }}" id="screen" autocomplete="off">
+            <div class="buttons">
+                <button type="button" class="clear" onclick="document.getElementById('screen').value = ''">C</button>
+                <button type="button" class="operator" onclick="document.getElementById('screen').value += '/'">/</button>
+                <button type="button" class="operator" onclick="document.getElementById('screen').value += '*'">×</button>
+                <button type="button" class="operator" onclick="document.getElementById('screen').value += '-'">-</button>
+                
+                <button type="button" onclick="document.getElementById('screen').value += '7'">7</button>
+                <button type="button" onclick="document.getElementById('screen').value += '8'">8</button>
+                <button type="button" onclick="document.getElementById('screen').value += '9'">9</button>
+                <button type="button" class="operator" onclick="document.getElementById('screen').value += '+'">+</button>
+                
+                <button type="button" onclick="document.getElementById('screen').value += '4'">4</button>
+                <button type="button" onclick="document.getElementById('screen').value += '5'">5</button>
+                <button type="button" onclick="document.getElementById('screen').value += '6'">6</button>
+                <button type="button" onclick="document.getElementById('screen').value += '.'">.</button>
+
+                <button type="button" onclick="document.getElementById('screen').value += '1'">1</button>
+                <button type="button" onclick="document.getElementById('screen').value += '2'">2</button>
+                <button type="button" onclick="document.getElementById('screen').value += '3'">3</button>
+                <button type="button" onclick="document.getElementById('screen').value += '0'">0</button>
+                
+                <button type="submit" class="equal">=</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
